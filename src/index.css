@@ -1,0 +1,82 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.head {
+  text-align: center;
+  position: absolute;
+  top: 120px;
+  left: 500px;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5));
+  width: 360px;
+  height: 420px;
+  color: #fff;
+  border-radius: 20px;
+  border: 1px solid white;
+}
+
+.head1 {
+  text-align: center;
+  position: absolute;
+  top: 60px;
+  left: 500px;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5));
+  width: 360px;
+  height: 550px;
+  color: #fff;
+  border-radius: 20px;
+  border: 1px solid white;
+
+}
+
+.log_head {
+  margin: 30px 20px 15px 20px;
+  padding-bottom: 10px;
+  border-radius: 50px;
+
+}
+
+.log_inp input {
+  width: 250px;
+  height: 40px;
+  margin: 20px;
+  outline: none;
+  background-color: transparent;
+  color: #fff;
+  border: none;
+  border-bottom: 1px solid white;
+}
+
+.log_inp .inp {
+  width: 20px;
+  height: auto;
+  margin: 0px;
+}
+
+.log_inp button {
+  width: 250px;
+  height: 40px;
+  border: none;
+  background-color: #2b8eff;
+  border-radius: 50px;
+  color: #fff;
+  font-size: 18px;
+}
+
+.nav_bar {
+  font-size: 40px;
+  text-decoration: none;
+  color: #000;
+}
+
+.home {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 90vh;
+}
+
+.home h1 {
+  font-size: 50px;
+}
